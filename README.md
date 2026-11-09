@@ -50,6 +50,15 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 ## 📂 Projetos em destaque
 
+### 📊 Inteligência de Receita | Análise Comercial e Financeira
+
+Projeto de **Business Intelligence e Engenharia de Dados** desenvolvido com dados públicos do **Olist**, voltado à análise de receitas, vendas e indicadores comerciais e financeiros, com foco na transformação de dados transacionais em informações estratégicas.
+
+**Tecnologias:** Python, PostgreSQL, SQL, Power BI, Power Query e DAX.  
+**Destaques:** construção de pipelines de dados, tratamento e validação das informações, modelagem dimensional baseada na metodologia Kimball, estruturação de fatos e dimensões em esquema estrela e desenvolvimento de dashboards executivos.
+
+🌐 [Conhecer meu portfólio](https://phfbr.github.io/)
+
 ### 🧠 NeuroInsights | Análise de Desempenho Cognitivo
 
 Projeto de análise exploratória com dados públicos do **NHANES**, utilizando Python e Power BI para investigar indicadores e padrões relacionados ao desempenho cognitivo.
