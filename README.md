@@ -59,6 +59,15 @@ Projeto de **Business Intelligence e Engenharia de Dados** desenvolvido com dado
 
 🌐 [Conhecer meu portfólio](https://phfbr.github.io/)
 
+### 💰 Painel de FP&A | Distribuidora Aurora
+
+Painel em HTML de **planejamento e análise financeira (FP&A)** com **dados fictícios**: compara orçado e realizado de uma distribuidora com 4 filiais, apresenta o resultado em DRE e mostra de onde vem a diferença do lucro (ponte do lucro, filiais, categorias e fluxo de caixa).
+
+**Tecnologias:** HTML, CSS, JavaScript, Chart.js, Python e Pandas.  
+**Destaques:** orçado comparável (só os meses que já têm realizado), modelo em esquema estrela e números conferidos contra a base gerada. Desenvolvido com a ajuda do Claude, da Anthropic, a partir das minhas decisões de tema, escopo e conteúdo.
+
+🔗 [Ver o painel](https://phfbr.github.io/aurora-fpa-dashboard/) · [Código](https://github.com/phfbr/aurora-fpa-dashboard) · [Detalhes no portfólio](https://phfbr.github.io/#p-aurora)
+
 ### 🧠 NeuroInsights | Análise de Desempenho Cognitivo
 
 Projeto de análise exploratória com dados públicos do **NHANES**, utilizando Python e Power BI para investigar indicadores e padrões relacionados ao desempenho cognitivo.
