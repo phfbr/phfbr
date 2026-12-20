@@ -57,7 +57,7 @@ Projeto de **Business Intelligence e Engenharia de Dados** desenvolvido com dado
 **Tecnologias:** Python, PostgreSQL, SQL, Power BI, Power Query e DAX.  
 **Destaques:** construção de pipelines de dados, tratamento e validação das informações, modelagem dimensional baseada na metodologia Kimball, estruturação de fatos e dimensões em esquema estrela e desenvolvimento de dashboards executivos.
 
-🌐 [Conhecer meu portfólio](https://phfbr.github.io/)
+🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-olist)
 
 ### 💰 Painel de FP&A | Distribuidora Aurora
 
@@ -75,7 +75,7 @@ Projeto de análise exploratória com dados públicos do **NHANES**, utilizando 
 **Tecnologias:** Python, Power BI e análise exploratória de dados.  
 **Destaques:** preparação e validação dos dados, construção de indicadores e visualizações interativas.
 
-🌐 [Conhecer meu portfólio](https://phfbr.github.io/)
+🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-neuro)
 
 ### ⚽ Goiás EC Performance Hub | Análise de Futebol
 
@@ -84,7 +84,7 @@ Análise do desempenho do Goiás Esporte Clube nas **38 partidas da Série B de 
 **Tecnologias:** Python, Power BI, Power Query e DAX.  
 **Destaques:** tratamento de dados, modelagem, métricas de desempenho e dashboards interativos.
 
-🌐 [Conhecer meu portfólio](https://phfbr.github.io/)
+🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-goias)
 
 ### 📊 People Analytics | Inteligência de Dados em RH
 
@@ -93,7 +93,7 @@ Projeto de Business Intelligence voltado à análise de indicadores de pessoas, 
 **Tecnologias:** Power BI, Power Query e DAX.  
 **Destaques:** indicadores, modelagem de dados e painéis analíticos.
 
-🌐 [Conhecer meu portfólio](https://phfbr.github.io/)
+🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-rh)
 
 ### ⚽ Vila Nova Sub-20 | Performance Hub
 
@@ -102,7 +102,7 @@ Projeto de análise de desempenho individual e coletivo com dados de partidas e 
 **Tecnologias:** Python, extração de dados e Power BI.  
 **Destaques:** tratamento de documentos, organização de bases de atletas e partidas, gols, cartões e substituições.
 
-🌐 [Conhecer meu portfólio](https://phfbr.github.io/)
+🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-vila)
 
 ---
 
