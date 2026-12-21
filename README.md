@@ -65,31 +65,42 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 🔗 [Código](https://github.com/phfbr/inteligencia-de-receita) · [Portfólio](https://phfbr.github.io/#p-olist)
 
 ### 🛡️ [CyberThreat Intelligence](https://github.com/phfbr/cyberthreat-intelligence)
-*Engenharia de Dados e BI · Python / API REST / Power BI*
 
-- **Responde:** quais vulnerabilidades são mais severas e que falhas (CWE) mais se repetem?
-- Pipeline que extrai registros CVE da API da NIST NVD e trata o JSON aninhado
-- Painel de 6 páginas com 2.743 vulnerabilidades
+*Engenharia de Dados e BI (Python / API REST / Power BI)*
+
+- **Pergunta de negócio:** quais vulnerabilidades públicas são mais severas e que tipos de falha (CWE) mais se repetem?
+- Pipeline que extrai registros CVE da API da **NIST NVD** (dados públicos) e trata o JSON aninhado.
+- Painel de 6 páginas com **2.743 vulnerabilidades** por severidade, classificação CWE, fabricantes e produtos.
 
 🔗 [Código](https://github.com/phfbr/cyberthreat-intelligence) · [Portfólio](https://phfbr.github.io/#p-cyber)
 
-### 💰 [Painel de FP&A: Distribuidora Aurora](https://phfbr.github.io/aurora-fpa-dashboard/)
-*Finanças · dados fictícios · HTML / JavaScript / Python*
+---
 
-- **Responde:** o que explica a diferença entre orçado e realizado e o que muda no caixa?
-- Painel interativo com DRE, ponte do lucro, filiais, categorias e fluxo de caixa
-- Feito com ajuda do Claude (Anthropic), com minhas decisões de tema, escopo e conteúdo
+### 💰 [Painel de FP&A: Distribuidora Aurora](https://phfbr.github.io/aurora-fpa-dashboard/)
+
+*Finanças (FP&A) · dados fictícios (HTML / JavaScript / Python)*
+
+- **Pergunta de negócio:** quanto a empresa realizou contra o orçado, quais linhas da DRE explicam a diferença e o que isso muda no caixa?
+- Painel interativo de uma distribuidora com 4 filiais: orçado x realizado, DRE, ponte do lucro, categorias e fluxo de caixa.
+- Orçado comparável (só os meses que já têm realizado) e números conferidos contra a base gerada.
+- Desenvolvido com a ajuda do Claude, da Anthropic, a partir das minhas decisões de tema, escopo e conteúdo.
 
 🔗 [Ver o painel](https://phfbr.github.io/aurora-fpa-dashboard/) · [Código](https://github.com/phfbr/aurora-fpa-dashboard) · [Portfólio](https://phfbr.github.io/#p-aurora)
 
-### 🧪 [Segmentação e Churn de Clientes](https://phfbr.github.io/churn-segmentacao-clientes/)
-*Python analítico · dados fictícios · Python / Pandas / scikit-learn*
+---
 
-- **Responde:** quem são os clientes de uma loja online e quem tende a parar de comprar?
-- Segmentação (RFM e K-Means) e previsão de churn, com validação temporal e limitações descritas
-- Feito em parceria com o Claude (Anthropic): defini o tema e o escopo e decidi os rumos
+### 🧪 [Segmentação e Churn de Clientes](https://phfbr.github.io/churn-segmentacao-clientes/)
+
+*Python analítico · dados fictícios (Python / Pandas / scikit-learn)*
+
+- **Pergunta de negócio:** quem são os clientes de uma loja online e quem tende a parar de comprar?
+- Segmentação com **RFM e K-Means** e previsão de churn, com validação temporal, intervalos de confiança e limitações descritas.
+- Janela de churn de 120 dias escolhida pelos dados e modelo comparado a uma regra simples (só recência). Relatório em HTML que abre direto no navegador.
+- Desenvolvido em parceria com o Claude, da Anthropic: participei de todas as etapas, defini o tema e o escopo e decidi os rumos.
 
 🔗 [Ver o relatório](https://phfbr.github.io/churn-segmentacao-clientes/) · [Código](https://github.com/phfbr/churn-segmentacao-clientes) · [Portfólio](https://phfbr.github.io/#p-churn)
+
+---
 
 ## 🗂️ Outros projetos
 
