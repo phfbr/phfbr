@@ -13,58 +13,72 @@ Transformo dados de diferentes áreas e sistemas em painéis, indicadores e aná
 
 ## Projetos em destaque
 
-### Inteligência de Receita | Engenharia de Dados e BI
+### Inteligência de Receita
+**Engenharia de Dados e BI** · dados públicos da Olist
 
-**Pergunta que responde:** como se comportam as vendas, a composição dos pedidos, a recompra de clientes e os pagamentos de um marketplace?
+> Como se comportam as vendas, a composição dos pedidos, a recompra de clientes e os pagamentos de um marketplace?
 
-Pipeline em Python e PostgreSQL com camadas Bronze, Silver e Gold, modelo dimensional em esquema estrela (Kimball), 130 verificações de qualidade aprovadas e dashboard em Power BI com 4 páginas.
+Pipeline com camadas Bronze, Silver e Gold, modelo dimensional em esquema estrela (Kimball), 130 verificações de qualidade aprovadas e dashboard em Power BI com 4 páginas.
 
-**Tecnologias:** Python, PostgreSQL, SQL, Power BI e DAX.  
-**Dados:** públicos, da Olist ([Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licença CC BY-NC-SA 4.0). Os arquivos originais não estão no repositório.
+`Python` `PostgreSQL` `SQL` `Power BI` `DAX`
 
-[Código](https://github.com/phfbr/inteligencia-de-receita) · [Detalhes no portfólio](https://phfbr.github.io/#p-olist)
+<sub>Fonte: [Olist no Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licença CC BY-NC-SA 4.0. Os arquivos originais não estão no repositório.</sub>
 
-### CyberThreat Intelligence | Engenharia de Dados e BI
+[![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/phfbr/inteligencia-de-receita) [![Detalhes no portfólio](https://img.shields.io/badge/Detalhes%20no%20portfólio-0A66C2?style=flat-square)](https://phfbr.github.io/#p-olist)
 
-**Pergunta que responde:** quais vulnerabilidades públicas são mais severas e que tipos de falha (CWE) mais se repetem?
+---
+
+### CyberThreat Intelligence
+**Engenharia de Dados e BI** · dados públicos da NVD (NIST)
+
+> Quais vulnerabilidades públicas são mais severas e que tipos de falha (CWE) mais se repetem?
 
 Pipeline que extrai registros CVE da API da NIST NVD, trata o JSON aninhado e alimenta um painel de 6 páginas com 2.743 vulnerabilidades por severidade e classificação CWE.
 
-**Tecnologias:** Python, API REST e Power BI.  
-**Dados:** públicos, da National Vulnerability Database (NIST).
+`Python` `API REST` `Power BI`
 
-[Código](https://github.com/phfbr/cyberthreat-intelligence) · [Detalhes no portfólio](https://phfbr.github.io/#p-cyber)
+[![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/phfbr/cyberthreat-intelligence) [![Detalhes no portfólio](https://img.shields.io/badge/Detalhes%20no%20portfólio-0A66C2?style=flat-square)](https://phfbr.github.io/#p-cyber)
 
-### Painel de FP&A | Distribuidora Aurora
+---
 
-**Pergunta que responde:** quanto a empresa realizou contra o orçado, quais linhas da DRE explicam a diferença e o que isso muda no caixa?
+### Painel de FP&A: Distribuidora Aurora
+**Finanças (FP&A)** · dados fictícios
 
-Painel em HTML com **dados fictícios** de uma distribuidora com 4 filiais: orçado x realizado, DRE, ponte do lucro, filiais, categorias e fluxo de caixa. O orçado é comparável (só os meses que já têm realizado) e os números foram conferidos contra a base gerada.
+> Quanto a empresa realizou contra o orçado, quais linhas da DRE explicam a diferença e o que isso muda no caixa?
 
-**Tecnologias:** HTML, CSS, JavaScript, Chart.js, Python e Pandas.  
-Desenvolvido com a ajuda do Claude, da Anthropic, a partir das minhas decisões de tema, escopo e conteúdo.
+Painel em HTML de uma distribuidora com 4 filiais: orçado x realizado, DRE, ponte do lucro, filiais, categorias e fluxo de caixa. O orçado é comparável (só os meses que já têm realizado) e os números foram conferidos contra a base gerada.
 
-[Ver o painel](https://phfbr.github.io/aurora-fpa-dashboard/) · [Código](https://github.com/phfbr/aurora-fpa-dashboard) · [Detalhes no portfólio](https://phfbr.github.io/#p-aurora)
+`HTML` `CSS` `JavaScript` `Chart.js` `Python` `Pandas`
 
-### Segmentação e Churn de Clientes | Python Analítico
+<sub>Desenvolvido com a ajuda do Claude, da Anthropic, a partir das minhas decisões de tema, escopo e conteúdo.</sub>
 
-**Pergunta que responde:** quem são os clientes de uma loja online e quem tende a parar de comprar?
+[![Ver painel](https://img.shields.io/badge/Ver%20painel-2EA44F?style=flat-square)](https://phfbr.github.io/aurora-fpa-dashboard/) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/phfbr/aurora-fpa-dashboard) [![Detalhes no portfólio](https://img.shields.io/badge/Detalhes%20no%20portfólio-0A66C2?style=flat-square)](https://phfbr.github.io/#p-aurora)
 
-Segmentação (RFM e K-Means) e previsão de churn com **dados fictícios**, com validação temporal, intervalos de confiança e limitações descritas. A janela de churn de 120 dias foi escolhida pelos dados e o modelo foi comparado a uma regra simples (só recência).
+---
 
-**Tecnologias:** Python, Pandas e scikit-learn.  
-Desenvolvido em parceria com o Claude, da Anthropic: participei de todas as etapas, defini o tema e o escopo e decidi os rumos.
+### Segmentação e Churn de Clientes
+**Python analítico** · dados fictícios
 
-[Ver o relatório](https://phfbr.github.io/churn-segmentacao-clientes/) · [Código](https://github.com/phfbr/churn-segmentacao-clientes) · [Detalhes no portfólio](https://phfbr.github.io/#p-churn)
+> Quem são os clientes de uma loja online e quem tende a parar de comprar?
+
+Segmentação (RFM e K-Means) e previsão de churn, com validação temporal, intervalos de confiança e limitações descritas. A janela de churn de 120 dias foi escolhida pelos dados e o modelo foi comparado a uma regra simples (só recência).
+
+`Python` `Pandas` `scikit-learn`
+
+<sub>Desenvolvido em parceria com o Claude, da Anthropic: participei de todas as etapas, defini o tema e o escopo e decidi os rumos.</sub>
+
+[![Ver relatório](https://img.shields.io/badge/Ver%20relatório-2EA44F?style=flat-square)](https://phfbr.github.io/churn-segmentacao-clientes/) [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/phfbr/churn-segmentacao-clientes) [![Detalhes no portfólio](https://img.shields.io/badge/Detalhes%20no%20portfólio-0A66C2?style=flat-square)](https://phfbr.github.io/#p-churn)
 
 ---
 
 ## Outros projetos
 
-- **NeuroInsights:** dados públicos do NHANES (2011 a 2014) integrados e auditados em Python, com 3.472 participantes e 18.671 avaliações cognitivas analisadas em Power BI. [Código](https://github.com/phfbr/neuroinsights-cognitive-analytics) · [Portfólio](https://phfbr.github.io/#p-neuro)
-- **Gestão Estratégica de RH:** recriação, com dados fictícios, de um painel que entreguei profissionalmente: headcount, massa salarial, diversidade e treinamentos (Power BI e SQL). [Portfólio](https://phfbr.github.io/#p-rh)
-- **Goiás EC Performance Hub:** as 38 partidas da Série B de 2025, tratadas em Python e analisadas em 5 páginas de Power BI. [Código](https://github.com/phfbr/goias-ec-performance-hub) · [Portfólio](https://phfbr.github.io/#p-goias)
-- **Vila Nova Sub-20 Performance Hub:** 7 partidas do Brasileiro Sub-20 B de 2026, com dados das súmulas oficiais da CBF (amostra pequena, não representa a temporada). [Código](https://github.com/phfbr/vila-nova-sub20-performance-hub) · [Portfólio](https://phfbr.github.io/#p-vila)
+| Projeto | O que é | Links |
+|---|---|---|
+| **NeuroInsights** | Dados públicos do NHANES (2011 a 2014) integrados e auditados em Python, com 3.472 participantes e 18.671 avaliações cognitivas analisadas em Power BI. | [Código](https://github.com/phfbr/neuroinsights-cognitive-analytics) · [Portfólio](https://phfbr.github.io/#p-neuro) |
+| **Gestão Estratégica de RH** | Recriação, com dados fictícios, de um painel que entreguei profissionalmente: headcount, massa salarial, diversidade e treinamentos (Power BI e SQL). | [Portfólio](https://phfbr.github.io/#p-rh) |
+| **Goiás EC Performance Hub** | As 38 partidas da Série B de 2025, tratadas em Python e analisadas em 5 páginas de Power BI. | [Código](https://github.com/phfbr/goias-ec-performance-hub) · [Portfólio](https://phfbr.github.io/#p-goias) |
+| **Vila Nova Sub-20 Performance Hub** | 7 partidas do Brasileiro Sub-20 B de 2026, com dados das súmulas oficiais da CBF (amostra pequena, não representa a temporada). | [Código](https://github.com/phfbr/vila-nova-sub20-performance-hub) · [Portfólio](https://phfbr.github.io/#p-vila) |
 
 > **Sobre os dados:** os projetos com dados fictícios estão sempre identificados como tal. Nos que usam dados públicos, a fonte é citada.
 
