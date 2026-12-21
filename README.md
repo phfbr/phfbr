@@ -1,4 +1,4 @@
-# Olá, eu sou Pedro Henrique!
+# Olá, eu sou Pedro Barbosa!
 
 ### Analista de Dados | Business Intelligence | Python | SQL | Power BI
 
