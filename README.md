@@ -12,7 +12,7 @@
 
 ---
 
-## Sobre mim
+## 👋 Sobre mim
 
 Sou **Analista de Dados**, com atuação em **Business Intelligence, modelagem de dados, desenvolvimento de dashboards e automação de processos**.
 
@@ -27,7 +27,7 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 ---
 
-## Competências técnicas
+## 🧰 Competências técnicas
 
 - **Linguagens:** Python, SQL e DAX
 - **BI e visualização:** Power BI, Power Query, Looker Studio e Tableau
