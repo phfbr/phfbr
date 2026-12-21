@@ -68,6 +68,15 @@ Painel em HTML de **planejamento e análise financeira (FP&A)** com **dados fict
 
 🔗 [Ver o painel](https://phfbr.github.io/aurora-fpa-dashboard/) · [Código](https://github.com/phfbr/aurora-fpa-dashboard) · [Detalhes no portfólio](https://phfbr.github.io/#p-aurora)
 
+### 🧪 Segmentação e Churn de Clientes | Python Analítico
+
+Projeto de **Python analítico** com **dados fictícios**: segmenta os clientes de uma loja online (RFM e K-Means) e prevê quem tende a parar de comprar, com validação temporal, intervalos de confiança e limitações descritas.
+
+**Tecnologias:** Python, Pandas, scikit-learn e Matplotlib.  
+**Destaques:** janela de churn de 120 dias escolhida pelos dados, modelo comparado a uma regra simples (só recência) e relatório em HTML que abre direto no navegador. Desenvolvido em parceria com o Claude, da Anthropic: participei de todas as etapas, defini o tema e o escopo e decidi os rumos.
+
+🔗 [Ver o relatório](https://phfbr.github.io/churn-segmentacao-clientes/) · [Código](https://github.com/phfbr/churn-segmentacao-clientes) · [Detalhes no portfólio](https://phfbr.github.io/#p-churn)
+
 ### 🧠 NeuroInsights | Análise de Desempenho Cognitivo
 
 Projeto de análise exploratória com dados públicos do **NHANES**, utilizando Python e Power BI para investigar indicadores e padrões relacionados ao desempenho cognitivo.
