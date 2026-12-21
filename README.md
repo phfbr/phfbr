@@ -1,4 +1,4 @@
-# Olá, eu sou Pedro Henrique! 👋
+# Olá, eu sou Pedro Henrique!
 
 ### Analista de Dados | Business Intelligence | Python | SQL | Power BI
 
@@ -9,7 +9,7 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
 Sou **Analista de Dados**, com atuação em **Business Intelligence, modelagem de dados, desenvolvimento de dashboards e automação de processos**.
 
@@ -24,7 +24,7 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 ---
 
-## 🧠 Competências técnicas
+## Competências técnicas
 
 - **Linguagens:** Python, SQL e DAX
 - **BI e visualização:** Power BI, Power Query, Looker Studio e Tableau
@@ -34,7 +34,7 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -50,7 +50,7 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 ## 📂 Projetos em destaque
 
-### 📊 Inteligência de Receita | Análise Comercial e Financeira
+### Inteligência de Receita | Análise Comercial e Financeira
 
 Projeto de **Business Intelligence e Engenharia de Dados** desenvolvido com dados públicos do **Olist**, voltado à análise de receitas, vendas e indicadores comerciais e financeiros, com foco na transformação de dados transacionais em informações estratégicas.
 
@@ -59,7 +59,7 @@ Projeto de **Business Intelligence e Engenharia de Dados** desenvolvido com dado
 
 🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-olist)
 
-### 💰 Painel de FP&A | Distribuidora Aurora
+### Painel de FP&A | Distribuidora Aurora
 
 Painel em HTML de **planejamento e análise financeira (FP&A)** com **dados fictícios**: compara orçado e realizado de uma distribuidora com 4 filiais, apresenta o resultado em DRE e mostra de onde vem a diferença do lucro (ponte do lucro, filiais, categorias e fluxo de caixa).
 
@@ -68,7 +68,7 @@ Painel em HTML de **planejamento e análise financeira (FP&A)** com **dados fict
 
 🔗 [Ver o painel](https://phfbr.github.io/aurora-fpa-dashboard/) · [Código](https://github.com/phfbr/aurora-fpa-dashboard) · [Detalhes no portfólio](https://phfbr.github.io/#p-aurora)
 
-### 🧪 Segmentação e Churn de Clientes | Python Analítico
+### Segmentação e Churn de Clientes | Python Analítico
 
 Projeto de **Python analítico** com **dados fictícios**: segmenta os clientes de uma loja online (RFM e K-Means) e prevê quem tende a parar de comprar, com validação temporal, intervalos de confiança e limitações descritas.
 
@@ -77,7 +77,7 @@ Projeto de **Python analítico** com **dados fictícios**: segmenta os clientes 
 
 🔗 [Ver o relatório](https://phfbr.github.io/churn-segmentacao-clientes/) · [Código](https://github.com/phfbr/churn-segmentacao-clientes) · [Detalhes no portfólio](https://phfbr.github.io/#p-churn)
 
-### 🧠 NeuroInsights | Análise de Desempenho Cognitivo
+### NeuroInsights | Análise de Desempenho Cognitivo
 
 Projeto de análise exploratória com dados públicos do **NHANES**, utilizando Python e Power BI para investigar indicadores e padrões relacionados ao desempenho cognitivo.
 
@@ -86,7 +86,7 @@ Projeto de análise exploratória com dados públicos do **NHANES**, utilizando 
 
 🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-neuro)
 
-### ⚽ Goiás EC Performance Hub | Análise de Futebol
+### Goiás EC Performance Hub | Análise de Futebol
 
 Análise do desempenho do Goiás Esporte Clube nas **38 partidas da Série B de 2025**, com indicadores coletivos, análise de confrontos e visualizações de desempenho.
 
@@ -95,7 +95,7 @@ Análise do desempenho do Goiás Esporte Clube nas **38 partidas da Série B de 
 
 🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-goias)
 
-### 📊 People Analytics | Inteligência de Dados em RH
+### People Analytics | Inteligência de Dados em RH
 
 Projeto de Business Intelligence voltado à análise de indicadores de pessoas, incluindo **massa salarial e treinamentos**, com foco em clareza visual e apoio à análise gerencial.
 
@@ -104,7 +104,7 @@ Projeto de Business Intelligence voltado à análise de indicadores de pessoas, 
 
 🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-rh)
 
-### ⚽ Vila Nova Sub-20 | Performance Hub
+### Vila Nova Sub-20 | Performance Hub
 
 Projeto de análise de desempenho individual e coletivo com dados de partidas e **súmulas oficiais da CBF**, estruturados para exploração analítica.
 
@@ -115,7 +115,7 @@ Projeto de análise de desempenho individual e coletivo com dados de partidas e 
 
 ---
 
-## 📬 Entre em contato
+## Entre em contato
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phfbr/)
 [![Email](https://img.shields.io/badge/EMAIL-444444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrohenriquefbr@gmail.com)
