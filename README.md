@@ -104,10 +104,33 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 ## 🗂️ Outros projetos
 
-- 🧠 **[NeuroInsights](https://github.com/phfbr/neuroinsights-cognitive-analytics):** dados públicos do NHANES (2011 a 2014), integrados e auditados em Python e analisados em Power BI · [Portfólio](https://phfbr.github.io/#p-neuro)
-- 👥 **[Gestão Estratégica de RH](https://phfbr.github.io/#p-rh):** recriação, com dados fictícios, de um painel de RH que entreguei profissionalmente
-- ⚽ **[Goiás EC Performance Hub](https://github.com/phfbr/goias-ec-performance-hub):** 38 partidas da Série B de 2025, em Python e Power BI · [Portfólio](https://phfbr.github.io/#p-goias)
-- ⚽ **[Vila Nova Sub-20 Performance Hub](https://github.com/phfbr/vila-nova-sub20-performance-hub):** 7 partidas do Sub-20 B de 2026 (súmulas da CBF), amostra pequena · [Portfólio](https://phfbr.github.io/#p-vila)
+### 🧠 NeuroInsights
+*Análise de dados de saúde · Python / SQL / Power BI*
+
+- Dados públicos do NHANES (2011 a 2014), integrados e auditados em Python e analisados em Power BI
+
+🔗 [Código](https://github.com/phfbr/neuroinsights-cognitive-analytics) · [Portfólio](https://phfbr.github.io/#p-neuro)
+
+### 👥 Gestão Estratégica de RH
+*Recriação com dados fictícios · SQL / Power BI*
+
+- Recriação de um painel de RH que entreguei profissionalmente
+
+🌐 [Portfólio](https://phfbr.github.io/#p-rh)
+
+### ⚽ Goiás EC Performance Hub
+*Análise esportiva · Python / Power BI*
+
+- 38 partidas da Série B de 2025, tratadas em Python e analisadas em Power BI
+
+🔗 [Código](https://github.com/phfbr/goias-ec-performance-hub) · [Portfólio](https://phfbr.github.io/#p-goias)
+
+### ⚽ Vila Nova Sub-20 Performance Hub
+*Análise esportiva · Python / Power BI*
+
+- 7 partidas do Sub-20 B de 2026 (súmulas da CBF), amostra pequena
+
+🔗 [Código](https://github.com/phfbr/vila-nova-sub20-performance-hub) · [Portfólio](https://phfbr.github.io/#p-vila)
 
 ---
 
