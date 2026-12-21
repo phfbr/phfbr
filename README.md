@@ -6,7 +6,8 @@ Transformo dados de diferentes áreas e sistemas em painéis, indicadores e aná
 🎓 Formado em Análise e Desenvolvimento de Sistemas.  
 📍 Goiânia, Goiás — Brasil.
 
-[**Portfólio completo**](https://phfbr.github.io/) · [LinkedIn](https://www.linkedin.com/in/phfbr/)
+[![Portfólio](https://img.shields.io/badge/PORTFÓLIO-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://phfbr.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phfbr/)
 
 ---
 
@@ -71,11 +72,17 @@ Desenvolvido em parceria com o Claude, da Anthropic: participei de todas as etap
 
 ## Competências técnicas
 
-- **Linguagens:** Python, SQL e DAX
-- **BI e visualização:** Power BI, Power Query, Looker Studio e Tableau
-- **Bancos de dados:** BigQuery, PostgreSQL, MySQL e SQL Server
-- **Dados e automação:** ETL e ELT, Pandas, Excel, n8n, Zapier, Zoho CRM, Git e GitHub
-- **Outras ferramentas:** VS Code e IA generativa aplicada a dados
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+**Também uso:** DAX, Power Query, Pandas, Tableau, MySQL, SQL Server, ETL e ELT, n8n, Zapier, Zoho CRM e IA generativa aplicada a dados.
 
 ---
 
