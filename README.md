@@ -2,7 +2,7 @@
 
 ### Analista de Dados | Business Intelligence | Python | SQL | Power BI
 
-Transformo dados de diferentes áreas e sistemas em painéis, indicadores e análises que apoiam decisões de negócio.  
+📊 Transformo dados de diferentes áreas e sistemas em painéis, indicadores e análises que apoiam decisões de negócio.  
 🎓 Formado em Análise e Desenvolvimento de Sistemas.  
 📍 Goiânia, Goiás — Brasil.
 
@@ -11,12 +11,12 @@ Transformo dados de diferentes áreas e sistemas em painéis, indicadores e aná
 
 ---
 
-## Projetos em destaque
+## 📂 Projetos em destaque
 
 ### Inteligência de Receita
-**Engenharia de Dados e BI** · dados públicos da Olist
+**📊 Engenharia de Dados e BI** · dados públicos da Olist
 
-> Como se comportam as vendas, a composição dos pedidos, a recompra de clientes e os pagamentos de um marketplace?
+> 💡 Como se comportam as vendas, a composição dos pedidos, a recompra de clientes e os pagamentos de um marketplace?
 
 Pipeline com camadas Bronze, Silver e Gold, modelo dimensional em esquema estrela (Kimball), 130 verificações de qualidade aprovadas e dashboard em Power BI com 4 páginas.
 
@@ -29,9 +29,9 @@ Pipeline com camadas Bronze, Silver e Gold, modelo dimensional em esquema estrel
 ---
 
 ### CyberThreat Intelligence
-**Engenharia de Dados e BI** · dados públicos da NVD (NIST)
+**🛡️ Engenharia de Dados e BI** · dados públicos da NVD (NIST)
 
-> Quais vulnerabilidades públicas são mais severas e que tipos de falha (CWE) mais se repetem?
+> 💡 Quais vulnerabilidades públicas são mais severas e que tipos de falha (CWE) mais se repetem?
 
 Pipeline que extrai registros CVE da API da NIST NVD, trata o JSON aninhado e alimenta um painel de 6 páginas com 2.743 vulnerabilidades por severidade e classificação CWE.
 
@@ -42,9 +42,9 @@ Pipeline que extrai registros CVE da API da NIST NVD, trata o JSON aninhado e al
 ---
 
 ### Painel de FP&A: Distribuidora Aurora
-**Finanças (FP&A)** · dados fictícios
+**💰 Finanças (FP&A)** · dados fictícios
 
-> Quanto a empresa realizou contra o orçado, quais linhas da DRE explicam a diferença e o que isso muda no caixa?
+> 💡 Quanto a empresa realizou contra o orçado, quais linhas da DRE explicam a diferença e o que isso muda no caixa?
 
 Painel em HTML de uma distribuidora com 4 filiais: orçado x realizado, DRE, ponte do lucro, filiais, categorias e fluxo de caixa. O orçado é comparável (só os meses que já têm realizado) e os números foram conferidos contra a base gerada.
 
@@ -57,9 +57,9 @@ Painel em HTML de uma distribuidora com 4 filiais: orçado x realizado, DRE, pon
 ---
 
 ### Segmentação e Churn de Clientes
-**Python analítico** · dados fictícios
+**🧪 Python analítico** · dados fictícios
 
-> Quem são os clientes de uma loja online e quem tende a parar de comprar?
+> 💡 Quem são os clientes de uma loja online e quem tende a parar de comprar?
 
 Segmentação (RFM e K-Means) e previsão de churn, com validação temporal, intervalos de confiança e limitações descritas. A janela de churn de 120 dias foi escolhida pelos dados e o modelo foi comparado a uma regra simples (só recência).
 
@@ -71,10 +71,10 @@ Segmentação (RFM e K-Means) e previsão de churn, com validação temporal, in
 
 ---
 
-## Outros projetos
+## 🗂️ Outros projetos
 
 #### NeuroInsights
-**Análise de dados de saúde · dados públicos do NHANES**
+**🧠 Análise de dados de saúde · dados públicos do NHANES**
 
 Dados do NHANES (2011 a 2014) integrados e auditados em Python, com 3.472 participantes e 18.671 avaliações cognitivas analisadas em Power BI.
 
@@ -83,7 +83,7 @@ Dados do NHANES (2011 a 2014) integrados e auditados em Python, com 3.472 partic
 [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/phfbr/neuroinsights-cognitive-analytics) [![Detalhes no portfólio](https://img.shields.io/badge/Detalhes%20no%20portfólio-0A66C2?style=flat-square)](https://phfbr.github.io/#p-neuro)
 
 #### Gestão Estratégica de RH
-**People Analytics · dados fictícios**
+**👥 People Analytics · dados fictícios**
 
 Recriação de um painel que entreguei profissionalmente: headcount, massa salarial, diversidade e treinamentos.
 
@@ -92,7 +92,7 @@ Recriação de um painel que entreguei profissionalmente: headcount, massa salar
 [![Detalhes no portfólio](https://img.shields.io/badge/Detalhes%20no%20portfólio-0A66C2?style=flat-square)](https://phfbr.github.io/#p-rh)
 
 #### Goiás EC Performance Hub
-**Análise esportiva**
+**⚽ Análise esportiva**
 
 As 38 partidas do Goiás na Série B de 2025, tratadas em Python e analisadas em 5 páginas de Power BI.
 
@@ -101,7 +101,7 @@ As 38 partidas do Goiás na Série B de 2025, tratadas em Python e analisadas em
 [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/phfbr/goias-ec-performance-hub) [![Detalhes no portfólio](https://img.shields.io/badge/Detalhes%20no%20portfólio-0A66C2?style=flat-square)](https://phfbr.github.io/#p-goias)
 
 #### Vila Nova Sub-20 Performance Hub
-**Análise esportiva · súmulas oficiais da CBF**
+**⚽ Análise esportiva · súmulas oficiais da CBF**
 
 Sete partidas do Brasileiro Sub-20 B de 2026, tratadas em Python e analisadas em 5 páginas de Power BI. A amostra é pequena e não representa a temporada.
 
@@ -113,7 +113,7 @@ Sete partidas do Brasileiro Sub-20 B de 2026, tratadas em Python e analisadas em
 
 ---
 
-## Competências técnicas
+## 🧠 Competências técnicas
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -129,7 +129,7 @@ Sete partidas do Brasileiro Sub-20 B de 2026, tratadas em Python e analisadas em
 
 ---
 
-## Entre em contato
+## 📬 Entre em contato
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phfbr/)
 [![Email](https://img.shields.io/badge/EMAIL-444444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrohenriquefbr@gmail.com)
