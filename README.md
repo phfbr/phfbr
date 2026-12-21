@@ -57,9 +57,10 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 ### 📊 [Inteligência de Receita](https://github.com/phfbr/inteligencia-de-receita)
 *Análise comercial e financeira · Python / PostgreSQL / Power BI*
 
-- **Responde:** como vão as vendas, a recompra e os pagamentos de um marketplace?
-- Pipeline Bronze, Silver e Gold com dados públicos da [Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (CC BY-NC-SA 4.0)
-- Modelo estrela (Kimball), 130 verificações de qualidade e dashboard de 4 páginas
+- **Pergunta de negócio:** como se comportam as vendas, a composição dos pedidos, a recompra de clientes e os pagamentos de um marketplace?
+- Pipeline com camadas **Bronze, Silver e Gold** a partir de dados públicos da Olist ([Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licença CC BY-NC-SA 4.0). Os arquivos originais não estão no repositório.
+- Modelo dimensional em **esquema estrela** (metodologia Kimball) e **130 verificações de qualidade** aprovadas.
+- Dashboard executivo em **Power BI** com 4 páginas: visão executiva, desempenho comercial, clientes e recompra e análise financeira.
 
 🔗 [Código](https://github.com/phfbr/inteligencia-de-receita) · [Portfólio](https://phfbr.github.io/#p-olist)
 
