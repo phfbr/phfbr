@@ -5,7 +5,7 @@
 📊 Transformando dados em informações que apoiam decisões.  
 💡 Apaixonado por análise de dados, tecnologia e soluções orientadas a resultados.  
 🎓 Formado em Análise e Desenvolvimento de Sistemas.  
-📍 Goiânia, Goiás — Brasil.
+📍 Goiânia, Goiás - Brasil.
 
 [![Portfólio](https://img.shields.io/badge/PORTFÓLIO-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://phfbr.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phfbr/)
@@ -56,7 +56,7 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 ## 🚀 Projetos em destaque
 
 ### 📊 [Inteligência de Receita](https://github.com/phfbr/inteligencia-de-receita)
-*Análise comercial e financeira · Python / PostgreSQL / Power BI*
+*Análise Comercial e Financeira · Python / PostgreSQL / Power BI*
 
 - **Pergunta de negócio:** como se comportam as vendas, a composição dos pedidos, a recompra de clientes e os pagamentos de um marketplace?
 - Pipeline com camadas **Bronze, Silver e Gold** a partir de dados públicos da Olist ([Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licença CC BY-NC-SA 4.0). Os arquivos originais não estão no repositório.
@@ -79,7 +79,7 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 ### 💰 [Painel de FP&A: Distribuidora Aurora](https://phfbr.github.io/aurora-fpa-dashboard/)
 
-*Finanças (FP&A) · dados fictícios (HTML / JavaScript / Python)*
+*Finanças (FP&A) · Dados Fictícios (HTML / JavaScript / Python)*
 
 - **Pergunta de negócio:** quanto a empresa realizou contra o orçado, quais linhas da DRE explicam a diferença e o que isso muda no caixa?
 - Painel interativo de uma distribuidora com 4 filiais: orçado x realizado, DRE, ponte do lucro, categorias e fluxo de caixa.
@@ -92,7 +92,7 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 ### 🧪 [Segmentação e Churn de Clientes](https://phfbr.github.io/churn-segmentacao-clientes/)
 
-*Python analítico · dados fictícios (Python / Pandas / scikit-learn)*
+*Python Analítico · Dados Fictícios (Python / Pandas / scikit-learn)*
 
 - **Pergunta de negócio:** quem são os clientes de uma loja online e quem tende a parar de comprar?
 - Segmentação com **RFM e K-Means** e previsão de churn, com validação temporal, intervalos de confiança e limitações descritas.
@@ -106,28 +106,28 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 ## 🗂️ Outros projetos
 
 ### 🧠 NeuroInsights
-*Análise de dados de saúde · Python / SQL / Power BI*
+*Análise de Dados de Saúde · Python / SQL / Power BI*
 
 - Dados públicos do NHANES (2011 a 2014), integrados e auditados em Python e analisados em Power BI
 
 🔗 [Código](https://github.com/phfbr/neuroinsights-cognitive-analytics) · [Portfólio](https://phfbr.github.io/#p-neuro)
 
 ### 👥 Gestão Estratégica de RH
-*Recriação com dados fictícios · SQL / Power BI*
+*Recriação com Dados Fictícios · SQL / Power BI*
 
 - Recriação de um painel de RH que entreguei profissionalmente
 
 🌐 [Portfólio](https://phfbr.github.io/#p-rh)
 
 ### ⚽ Goiás EC Performance Hub
-*Análise esportiva · Python / Power BI*
+*Análise Esportiva · Python / Power BI*
 
 - 38 partidas da Série B de 2025, tratadas em Python e analisadas em Power BI
 
 🔗 [Código](https://github.com/phfbr/goias-ec-performance-hub) · [Portfólio](https://phfbr.github.io/#p-goias)
 
 ### ⚽ Vila Nova Sub-20 Performance Hub
-*Análise esportiva · Python / Power BI*
+*Análise Esportiva · Python / Power BI*
 
 - 7 partidas do Sub-20 B de 2026 (súmulas da CBF), amostra pequena
 
