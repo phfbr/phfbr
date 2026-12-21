@@ -73,12 +73,41 @@ Segmentação (RFM e K-Means) e previsão de churn, com validação temporal, in
 
 ## Outros projetos
 
-| Projeto | O que é | Links |
-|---|---|---|
-| **NeuroInsights** | Dados públicos do NHANES (2011 a 2014) integrados e auditados em Python, com 3.472 participantes e 18.671 avaliações cognitivas analisadas em Power BI. | [Código](https://github.com/phfbr/neuroinsights-cognitive-analytics) · [Portfólio](https://phfbr.github.io/#p-neuro) |
-| **Gestão Estratégica de RH** | Recriação, com dados fictícios, de um painel que entreguei profissionalmente: headcount, massa salarial, diversidade e treinamentos (Power BI e SQL). | [Portfólio](https://phfbr.github.io/#p-rh) |
-| **Goiás EC Performance Hub** | As 38 partidas da Série B de 2025, tratadas em Python e analisadas em 5 páginas de Power BI. | [Código](https://github.com/phfbr/goias-ec-performance-hub) · [Portfólio](https://phfbr.github.io/#p-goias) |
-| **Vila Nova Sub-20 Performance Hub** | 7 partidas do Brasileiro Sub-20 B de 2026, com dados das súmulas oficiais da CBF (amostra pequena, não representa a temporada). | [Código](https://github.com/phfbr/vila-nova-sub20-performance-hub) · [Portfólio](https://phfbr.github.io/#p-vila) |
+#### NeuroInsights
+**Análise de dados de saúde · dados públicos do NHANES**
+
+Dados do NHANES (2011 a 2014) integrados e auditados em Python, com 3.472 participantes e 18.671 avaliações cognitivas analisadas em Power BI.
+
+`Python` `SQL` `Power BI`
+
+[![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/phfbr/neuroinsights-cognitive-analytics) [![Detalhes no portfólio](https://img.shields.io/badge/Detalhes%20no%20portfólio-0A66C2?style=flat-square)](https://phfbr.github.io/#p-neuro)
+
+#### Gestão Estratégica de RH
+**People Analytics · dados fictícios**
+
+Recriação de um painel que entreguei profissionalmente: headcount, massa salarial, diversidade e treinamentos.
+
+`SQL` `Power BI`
+
+[![Detalhes no portfólio](https://img.shields.io/badge/Detalhes%20no%20portfólio-0A66C2?style=flat-square)](https://phfbr.github.io/#p-rh)
+
+#### Goiás EC Performance Hub
+**Análise esportiva**
+
+As 38 partidas do Goiás na Série B de 2025, tratadas em Python e analisadas em 5 páginas de Power BI.
+
+`Python` `Power BI`
+
+[![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/phfbr/goias-ec-performance-hub) [![Detalhes no portfólio](https://img.shields.io/badge/Detalhes%20no%20portfólio-0A66C2?style=flat-square)](https://phfbr.github.io/#p-goias)
+
+#### Vila Nova Sub-20 Performance Hub
+**Análise esportiva · súmulas oficiais da CBF**
+
+Sete partidas do Brasileiro Sub-20 B de 2026, tratadas em Python e analisadas em 5 páginas de Power BI. A amostra é pequena e não representa a temporada.
+
+`Python` `Power BI`
+
+[![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/phfbr/vila-nova-sub20-performance-hub) [![Detalhes no portfólio](https://img.shields.io/badge/Detalhes%20no%20portfólio-0A66C2?style=flat-square)](https://phfbr.github.io/#p-vila)
 
 > **Sobre os dados:** os projetos com dados fictícios estão sempre identificados como tal. Nos que usam dados públicos, a fonte é citada.
 
