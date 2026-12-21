@@ -2,25 +2,70 @@
 
 ### Analista de Dados | Business Intelligence | Python | SQL | Power BI
 
-📊 Transformando dados em informações que apoiam decisões.  
-💡 Apaixonado por análise de dados, tecnologia e soluções orientadas a resultados.  
+Transformo dados de diferentes áreas e sistemas em painéis, indicadores e análises que apoiam decisões de negócio.  
 🎓 Formado em Análise e Desenvolvimento de Sistemas.  
 📍 Goiânia, Goiás — Brasil.
 
+[**Portfólio completo**](https://phfbr.github.io/) · [LinkedIn](https://www.linkedin.com/in/phfbr/)
+
 ---
 
-## Sobre mim
+## Projetos em destaque
 
-Sou **Analista de Dados**, com atuação em **Business Intelligence, modelagem de dados, desenvolvimento de dashboards e automação de processos**.
+### Inteligência de Receita | Engenharia de Dados e BI
 
-Gosto de transformar dados complexos em análises claras, identificar padrões e construir soluções que facilitem a tomada de decisões. Meus projetos exploram diferentes contextos, de indicadores de negócios a análises esportivas e dados públicos.
+**Pergunta que responde:** como se comportam as vendas, a composição dos pedidos, a recompra de clientes e os pagamentos de um marketplace?
 
-**Principais áreas de interesse:**
-- Análise exploratória e tratamento de dados
-- Business Intelligence e visualização de informações
-- SQL, modelagem de dados e ETL
-- Python aplicado à análise e automação
-- Indicadores de desempenho e storytelling com dados
+Pipeline em Python e PostgreSQL com camadas Bronze, Silver e Gold, modelo dimensional em esquema estrela (Kimball), 130 verificações de qualidade aprovadas e dashboard em Power BI com 4 páginas.
+
+**Tecnologias:** Python, PostgreSQL, SQL, Power BI e DAX.  
+**Dados:** públicos, da Olist ([Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licença CC BY-NC-SA 4.0). Os arquivos originais não estão no repositório.
+
+[Código](https://github.com/phfbr/inteligencia-de-receita) · [Detalhes no portfólio](https://phfbr.github.io/#p-olist)
+
+### CyberThreat Intelligence | Engenharia de Dados e BI
+
+**Pergunta que responde:** quais vulnerabilidades públicas são mais severas e que tipos de falha (CWE) mais se repetem?
+
+Pipeline que extrai registros CVE da API da NIST NVD, trata o JSON aninhado e alimenta um painel de 6 páginas com 2.743 vulnerabilidades por severidade e classificação CWE.
+
+**Tecnologias:** Python, API REST e Power BI.  
+**Dados:** públicos, da National Vulnerability Database (NIST).
+
+[Código](https://github.com/phfbr/cyberthreat-intelligence) · [Detalhes no portfólio](https://phfbr.github.io/#p-cyber)
+
+### Painel de FP&A | Distribuidora Aurora
+
+**Pergunta que responde:** quanto a empresa realizou contra o orçado, quais linhas da DRE explicam a diferença e o que isso muda no caixa?
+
+Painel em HTML com **dados fictícios** de uma distribuidora com 4 filiais: orçado x realizado, DRE, ponte do lucro, filiais, categorias e fluxo de caixa. O orçado é comparável (só os meses que já têm realizado) e os números foram conferidos contra a base gerada.
+
+**Tecnologias:** HTML, CSS, JavaScript, Chart.js, Python e Pandas.  
+Desenvolvido com a ajuda do Claude, da Anthropic, a partir das minhas decisões de tema, escopo e conteúdo.
+
+[Ver o painel](https://phfbr.github.io/aurora-fpa-dashboard/) · [Código](https://github.com/phfbr/aurora-fpa-dashboard) · [Detalhes no portfólio](https://phfbr.github.io/#p-aurora)
+
+### Segmentação e Churn de Clientes | Python Analítico
+
+**Pergunta que responde:** quem são os clientes de uma loja online e quem tende a parar de comprar?
+
+Segmentação (RFM e K-Means) e previsão de churn com **dados fictícios**, com validação temporal, intervalos de confiança e limitações descritas. A janela de churn de 120 dias foi escolhida pelos dados e o modelo foi comparado a uma regra simples (só recência).
+
+**Tecnologias:** Python, Pandas e scikit-learn.  
+Desenvolvido em parceria com o Claude, da Anthropic: participei de todas as etapas, defini o tema e o escopo e decidi os rumos.
+
+[Ver o relatório](https://phfbr.github.io/churn-segmentacao-clientes/) · [Código](https://github.com/phfbr/churn-segmentacao-clientes) · [Detalhes no portfólio](https://phfbr.github.io/#p-churn)
+
+---
+
+## Outros projetos
+
+- **NeuroInsights:** dados públicos do NHANES (2011 a 2014) integrados e auditados em Python, com 3.472 participantes e 18.671 avaliações cognitivas analisadas em Power BI. [Código](https://github.com/phfbr/neuroinsights-cognitive-analytics) · [Portfólio](https://phfbr.github.io/#p-neuro)
+- **Gestão Estratégica de RH:** recriação, com dados fictícios, de um painel que entreguei profissionalmente: headcount, massa salarial, diversidade e treinamentos (Power BI e SQL). [Portfólio](https://phfbr.github.io/#p-rh)
+- **Goiás EC Performance Hub:** as 38 partidas da Série B de 2025, tratadas em Python e analisadas em 5 páginas de Power BI. [Código](https://github.com/phfbr/goias-ec-performance-hub) · [Portfólio](https://phfbr.github.io/#p-goias)
+- **Vila Nova Sub-20 Performance Hub:** 7 partidas do Brasileiro Sub-20 B de 2026, com dados das súmulas oficiais da CBF (amostra pequena, não representa a temporada). [Código](https://github.com/phfbr/vila-nova-sub20-performance-hub) · [Portfólio](https://phfbr.github.io/#p-vila)
+
+> **Sobre os dados:** os projetos com dados fictícios estão sempre identificados como tal. Nos que usam dados públicos, a fonte é citada.
 
 ---
 
@@ -28,90 +73,9 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 - **Linguagens:** Python, SQL e DAX
 - **BI e visualização:** Power BI, Power Query, Looker Studio e Tableau
-- **Bancos de dados:** BigQuery, MySQL, PostgreSQL e SQL Server
-- **Dados e automação:** ETL, Pandas, Excel, Git, GitHub e Zapier
-- **Outras ferramentas:** VS Code, CRM e ferramentas de IA generativa
-
----
-
-## Tecnologias e ferramentas
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 📂 Projetos em destaque
-
-### Inteligência de Receita | Análise Comercial e Financeira
-
-Projeto de **Business Intelligence e Engenharia de Dados** desenvolvido com dados públicos do **Olist**, voltado à análise de receitas, vendas e indicadores comerciais e financeiros, com foco na transformação de dados transacionais em informações estratégicas.
-
-**Tecnologias:** Python, PostgreSQL, SQL, Power BI, Power Query e DAX.  
-**Destaques:** construção de pipelines de dados, tratamento e validação das informações, modelagem dimensional baseada na metodologia Kimball, estruturação de fatos e dimensões em esquema estrela e desenvolvimento de dashboards executivos.
-
-🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-olist)
-
-### Painel de FP&A | Distribuidora Aurora
-
-Painel em HTML de **planejamento e análise financeira (FP&A)** com **dados fictícios**: compara orçado e realizado de uma distribuidora com 4 filiais, apresenta o resultado em DRE e mostra de onde vem a diferença do lucro (ponte do lucro, filiais, categorias e fluxo de caixa).
-
-**Tecnologias:** HTML, CSS, JavaScript, Chart.js, Python e Pandas.  
-**Destaques:** orçado comparável (só os meses que já têm realizado), modelo em esquema estrela e números conferidos contra a base gerada. Desenvolvido com a ajuda do Claude, da Anthropic, a partir das minhas decisões de tema, escopo e conteúdo.
-
-🔗 [Ver o painel](https://phfbr.github.io/aurora-fpa-dashboard/) · [Código](https://github.com/phfbr/aurora-fpa-dashboard) · [Detalhes no portfólio](https://phfbr.github.io/#p-aurora)
-
-### Segmentação e Churn de Clientes | Python Analítico
-
-Projeto de **Python analítico** com **dados fictícios**: segmenta os clientes de uma loja online (RFM e K-Means) e prevê quem tende a parar de comprar, com validação temporal, intervalos de confiança e limitações descritas.
-
-**Tecnologias:** Python, Pandas, scikit-learn e Matplotlib.  
-**Destaques:** janela de churn de 120 dias escolhida pelos dados, modelo comparado a uma regra simples (só recência) e relatório em HTML que abre direto no navegador. Desenvolvido em parceria com o Claude, da Anthropic: participei de todas as etapas, defini o tema e o escopo e decidi os rumos.
-
-🔗 [Ver o relatório](https://phfbr.github.io/churn-segmentacao-clientes/) · [Código](https://github.com/phfbr/churn-segmentacao-clientes) · [Detalhes no portfólio](https://phfbr.github.io/#p-churn)
-
-### NeuroInsights | Análise de Desempenho Cognitivo
-
-Projeto de análise exploratória com dados públicos do **NHANES**, utilizando Python e Power BI para investigar indicadores e padrões relacionados ao desempenho cognitivo.
-
-**Tecnologias:** Python, Power BI e análise exploratória de dados.  
-**Destaques:** preparação e validação dos dados, construção de indicadores e visualizações interativas.
-
-🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-neuro)
-
-### Goiás EC Performance Hub | Análise de Futebol
-
-Análise do desempenho do Goiás Esporte Clube nas **38 partidas da Série B de 2025**, com indicadores coletivos, análise de confrontos e visualizações de desempenho.
-
-**Tecnologias:** Python, Power BI, Power Query e DAX.  
-**Destaques:** tratamento de dados, modelagem, métricas de desempenho e dashboards interativos.
-
-🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-goias)
-
-### People Analytics | Inteligência de Dados em RH
-
-Projeto de Business Intelligence voltado à análise de indicadores de pessoas, incluindo **massa salarial e treinamentos**, com foco em clareza visual e apoio à análise gerencial.
-
-**Tecnologias:** Power BI, Power Query e DAX.  
-**Destaques:** indicadores, modelagem de dados e painéis analíticos.
-
-🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-rh)
-
-### Vila Nova Sub-20 | Performance Hub
-
-Projeto de análise de desempenho individual e coletivo com dados de partidas e **súmulas oficiais da CBF**, estruturados para exploração analítica.
-
-**Tecnologias:** Python, extração de dados e Power BI.  
-**Destaques:** tratamento de documentos, organização de bases de atletas e partidas, gols, cartões e substituições.
-
-🌐 [Ver detalhes no portfólio](https://phfbr.github.io/#p-vila)
+- **Bancos de dados:** BigQuery, PostgreSQL, MySQL e SQL Server
+- **Dados e automação:** ETL e ELT, Pandas, Excel, n8n, Zapier, Zoho CRM, Git e GitHub
+- **Outras ferramentas:** VS Code e IA generativa aplicada a dados
 
 ---
 
