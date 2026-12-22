@@ -87,6 +87,19 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 ---
 
+### 🏦 [Selic, Crédito e Varejo](https://phfbr.github.io/pipeline-juros-credito-bcb-ibge/)
+
+*Engenharia de Analytics · Dados Públicos (Python / BigQuery / dbt / SQL)*
+
+- **Pergunta de negócio:** quando a Selic muda, em quanto tempo isso chega ao crédito das famílias e ao varejo, no Brasil e em Goiás?
+- Pipeline com as APIs do **BCB e do IBGE**, carga no BigQuery e modelos dbt em camadas, com testes e documentação.
+- O juro do crédito livre às famílias acompanha a Selic com cerca de 2 meses de atraso; no varejo a relação muda entre os períodos, e não há prazo confiável. São correlações, não causa.
+- Desenvolvido em parceria com o Claude, da Anthropic: defini o tema e o escopo e aprovei a pergunta e as decisões de método.
+
+🔗 [Ver o relatório](https://phfbr.github.io/pipeline-juros-credito-bcb-ibge/) · [Código](https://github.com/phfbr/pipeline-juros-credito-bcb-ibge) · [Portfólio](https://phfbr.github.io/#p-selic)
+
+---
+
 ## 🗂️ Outros projetos
 
 - 🧠 **NeuroInsights:** dados públicos do NHANES (2011 a 2014), integrados e auditados em Python e analisados em Power BI.
