@@ -104,8 +104,8 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 - 🏦 **Selic, Crédito e Varejo:** pipeline com as APIs do BCB e do IBGE, BigQuery e dbt, desenvolvido em parceria com o Claude, da Anthropic.
   - 🔗 [Ver o relatório](https://phfbr.github.io/pipeline-juros-credito-bcb-ibge/) · [Código](https://github.com/phfbr/pipeline-juros-credito-bcb-ibge) · [Portfólio](https://phfbr.github.io/#p-selic)
-- 👥 **Gestão Estratégica de RH:** recriação, com dados fictícios, de um painel de RH que entreguei profissionalmente.
-  - 🌐 [Portfólio](https://phfbr.github.io/#p-rh)
+- 👥 **Gestão Estratégica de RH:** painel de People Analytics em Power BI com oito páginas, baseado em um projeto real e recriado com dados fictícios.
+  - 🔗 [Código](https://github.com/phfbr/nexumana-people-analytics) · [Portfólio](https://phfbr.github.io/#p-rh)
 - ⚽ **Goiás EC Performance Hub:** 38 partidas da Série B de 2025, tratadas em Python e analisadas em Power BI.
   - 🔗 [Código](https://github.com/phfbr/goias-ec-performance-hub) · [Portfólio](https://phfbr.github.io/#p-goias)
 - ⚽ **Vila Nova Sub-20 Performance Hub:** 7 partidas do Sub-20 B de 2026 (súmulas da CBF), amostra pequena.
