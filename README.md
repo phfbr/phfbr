@@ -30,9 +30,9 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 ## 🧰 Competências técnicas
 
 - **Linguagens:** Python, SQL e DAX
-- **BI e visualização:** Power BI, Power Query, Looker Studio e Tableau
-- **Bancos de dados:** BigQuery, MySQL, PostgreSQL e SQL Server
-- **Dados e automação:** ETL e ELT, Pandas, Excel, n8n, Zapier, Zoho CRM, Git e GitHub
+- **BI e visualização:** Power BI, Power Query e Looker Studio
+- **Bancos de dados:** BigQuery, PostgreSQL e MySQL
+- **Dados e automação:** ETL e ELT, Pandas, Excel, n8n, Zoho CRM, Git e GitHub
 - **Outras ferramentas:** VS Code, CRM e ferramentas de IA generativa
 
 ---
@@ -45,7 +45,8 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 - **Pergunta de negócio:** como se comportam as vendas, a composição dos pedidos, a recompra de clientes e os pagamentos de um marketplace?
 - Pipeline com camadas **Bronze, Silver e Gold** a partir de dados públicos da Olist ([Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licença CC BY-NC-SA 4.0). Os arquivos originais não estão no repositório.
 - Modelo dimensional em **esquema estrela** (metodologia Kimball) e **130 verificações de qualidade** aprovadas.
-- Dashboard executivo em **Power BI** com 4 páginas: visão executiva, desempenho comercial, clientes e recompra e análise financeira.
+- **Principais achados:** só 2,16% dos clientes voltaram a comprar, e 10% dos vendedores concentram 67,6% do valor de produtos.
+- Dashboard em **Power BI** com 4 páginas.
 
 🔗 [Código](https://github.com/phfbr/inteligencia-de-receita) · [Portfólio](https://phfbr.github.io/#p-olist)
 
@@ -55,9 +56,21 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 - **Pergunta de negócio:** quais vulnerabilidades públicas são mais severas e que tipos de falha (CWE) mais se repetem?
 - Pipeline que extrai registros CVE da API da **NIST NVD** (dados públicos) e trata o JSON aninhado.
-- Painel de 6 páginas com **2.743 vulnerabilidades** por severidade, classificação CWE, fabricantes e produtos.
+- Painel de 6 páginas com **2.743 vulnerabilidades** de uma semana (1º a 7/10/2026): 48,7% têm severidade alta ou crítica.
 
 🔗 [Código](https://github.com/phfbr/cyberthreat-intelligence) · [Portfólio](https://phfbr.github.io/#p-cyber)
+
+---
+
+### 🧠 [NeuroInsights](https://github.com/phfbr/neuroinsights-cognitive-analytics)
+
+*Análise Exploratória · Dados Públicos (Python / Power BI)*
+
+- **Pergunta de negócio:** como o desempenho em testes cognitivos varia com idade e escolaridade em pessoas com 60 anos ou mais?
+- Dados do NHANES (2011 a 2014), integrados e auditados em Python e analisados em Power BI: **3.472 participantes** e 6 testes.
+- A média cai com a idade nos seis testes, e a diferença por escolaridade é ainda maior no teste de velocidade de processamento. São associações na amostra, não causa.
+
+🔗 [Código](https://github.com/phfbr/neuroinsights-cognitive-analytics) · [Portfólio](https://phfbr.github.io/#p-neuro)
 
 ---
 
@@ -87,23 +100,10 @@ Gosto de transformar dados complexos em análises claras, identificar padrões e
 
 ---
 
-### 🏦 [Selic, Crédito e Varejo](https://phfbr.github.io/pipeline-juros-credito-bcb-ibge/)
-
-*Engenharia de Analytics · Dados Públicos (Python / BigQuery / dbt / SQL)*
-
-- **Pergunta de negócio:** quando a Selic muda, em quanto tempo isso chega ao crédito das famílias e ao varejo, no Brasil e em Goiás?
-- Pipeline com as APIs do **BCB e do IBGE**, carga no BigQuery e modelos dbt em camadas, com testes e documentação.
-- O juro do crédito livre às famílias acompanha a Selic com cerca de 2 meses de atraso; no varejo a relação muda entre os períodos, e não há prazo confiável. São correlações, não causa.
-- Desenvolvido em parceria com o Claude, da Anthropic: defini o tema e o escopo e aprovei a pergunta e as decisões de método.
-
-🔗 [Ver o relatório](https://phfbr.github.io/pipeline-juros-credito-bcb-ibge/) · [Código](https://github.com/phfbr/pipeline-juros-credito-bcb-ibge) · [Portfólio](https://phfbr.github.io/#p-selic)
-
----
-
 ## 🗂️ Outros projetos
 
-- 🧠 **NeuroInsights:** dados públicos do NHANES (2011 a 2014), integrados e auditados em Python e analisados em Power BI.
-  - 🔗 [Código](https://github.com/phfbr/neuroinsights-cognitive-analytics) · [Portfólio](https://phfbr.github.io/#p-neuro)
+- 🏦 **Selic, Crédito e Varejo:** pipeline com as APIs do BCB e do IBGE, BigQuery e dbt, desenvolvido em parceria com o Claude, da Anthropic.
+  - 🔗 [Ver o relatório](https://phfbr.github.io/pipeline-juros-credito-bcb-ibge/) · [Código](https://github.com/phfbr/pipeline-juros-credito-bcb-ibge) · [Portfólio](https://phfbr.github.io/#p-selic)
 - 👥 **Gestão Estratégica de RH:** recriação, com dados fictícios, de um painel de RH que entreguei profissionalmente.
   - 🌐 [Portfólio](https://phfbr.github.io/#p-rh)
 - ⚽ **Goiás EC Performance Hub:** 38 partidas da Série B de 2025, tratadas em Python e analisadas em Power BI.
